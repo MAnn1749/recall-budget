@@ -1,0 +1,4 @@
+RecallBudget | 2026-12-30 | 12/15 min | 9 training examples
+  7 min | Working memory | priority 5 | 9d gap, 62% estimated miss
+  5 min | Signal detection | priority 4 | 7d gap, 57% estimated miss
+Deferred: 3
